@@ -1,0 +1,6 @@
+char=input("ENTER A CHARACTER:-")
+if char in "aeiouAEIOU":
+    print("THE CHARACTER MENTIONED IN THE PROGRAM IS VOWEL!!")
+
+else:
+    print("THE CHARACTER MENTIONE IN THE PROGRAM IS CONSONANT!!")

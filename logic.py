@@ -1,0 +1,5 @@
+c =int(input("ENTER FIRST NUMBER:"))
+z = int(input("ENTER SECOND NUMBER:"))
+print("C>0 AND Z>0:",c>0 and z>0)
+print("C>0 OR Z>0:",c>0 or z>0)
+print("NOT(C>0):",not(c>0))

@@ -1,0 +1,8 @@
+m = int(input("ENTER FIRST NUMBER:"))
+n = int(input("ENTER SECOND NUMBER"))
+print("M==N:",m==n)
+print("M!=N:",m!=n)
+print("M>N:",m>n)
+print("M<N:",m<n)
+print("M>=N:",m>=n)
+print("M<=N:",m<=n)
